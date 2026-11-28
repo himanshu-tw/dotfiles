@@ -24,7 +24,4 @@ stow nvim
 stow sway
 stow waybar
 stow wofi
-stow starship
 stow ghostty
-stow .tmux-cht-command
-stow .tmux-cht-languages
